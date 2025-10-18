@@ -6,6 +6,10 @@ import java.io.FileNotFoundException;
 import java.io.FileOutputStream;
 import java.io.IOException;
 import java.util.Scanner;
+/**
+ * @author Mar
+ * @version 1.0
+ */
 
 public class Tarea4 {
 
